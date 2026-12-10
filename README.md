@@ -11,7 +11,6 @@
 | Project | What it is | Live demo |
 |---|---|---|
 | 📰 **[NewsMatrix (SharperEye)](https://newsmatrix.news)** | See how the press in different countries covers the same story, side by side, with AI analysis of shared facts and contradictions. | [newsmatrix.news](https://newsmatrix.news) |
-| 🌍 **[Life Marathon: Open World](https://github.com/deswear/yasam-maratonu)** | Open-world life sim in the browser: 6 biomes, city traffic, animals, home, garden and procedural music. EN / TR. | [Play](https://deswear.github.io/yasam-maratonu/dunya.html) |
 | 🛡️ **[TEPEGÖZ](https://github.com/deswear/Tepegoz)** | Zero-dependency Node.js personal assistant with a hardened core: encrypted secrets, taint tracking against prompt injection, hash-chained audit log. | [Security showcase](https://tepegoz-demo.onrender.com) |
 | 🏔️ **[Yaşam Maratonu 4D](https://github.com/deswear/yasam-maratonu-4d)** | Godot 4.3 3D RPG exported to WebAssembly. Time, seasons, quests and combat run in the browser. | [Play](https://deswear.github.io/yasam-maratonu-4d/) |
 | 🥊 **[Street Grudge](https://github.com/deswear/street-grudge)** | Satirical 2D split-screen Street Fighter-style fighting game plus a top-down open-world city brawl, with a Grudge Meter. | [Play](https://deswear.github.io/street-grudge/) |
