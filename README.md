@@ -1,65 +1,87 @@
 <div align="center">
 
-# Berkehan (`@deswear`)
+# Lingula
 
-**Web Oyunları • Siber Güvenlik & Uyum (MASAK / FATCA / CRS) • Kanıt Odaklı Yapay Zekâ & Arşiv Araçları**  
-*Building zero-dependency browser games, security-hardened compliance workbenches, and evidence-grounded AI systems.*
+**Zero-dependency, offline-first, verifiable software — built to outlast its stack.**  
+*Named after a ~450-million-year-old living fossil: small shell, minimal moving parts, still running.*
 
-[![NewsMatrix](https://img.shields.io/badge/Live-NewsMatrix.news-0ea5e9?style=for-the-badge)](https://newsmatrix.news)
-[![Yaşam Maratonu 2D](https://img.shields.io/badge/Play-Ya%C5%9Fam%20Maratonu%202D%20v14-22c55e?style=for-the-badge)](https://deswear.github.io/yasam-maratonu-2d/)
-[![Street Grudge](https://img.shields.io/badge/Play-Street%20Grudge%20v3.3-ef4444?style=for-the-badge)](https://deswear.github.io/street-grudge/)
-[![TEPEGÖZ Sandbox](https://img.shields.io/badge/Sandbox-TEPEG%C3%96Z%20KYC%2FAML-f59e0b?style=for-the-badge)](https://deswear.github.io/tepegoz-workbench/)
-[![Şecere Atölyesi v2](https://img.shields.io/badge/Ar%C5%9Fiv-%C5%9Eecere%20At%C3%B6lyesi%20v2-d97706?style=for-the-badge)](https://deswear.github.io/devlet-arsivleri-soykutugu/)
+[![Live: NewsMatrix](https://img.shields.io/badge/Live-NewsMatrix.news-0ea5e9?style=for-the-badge)](https://newsmatrix.news)
+[![Sandbox: TEPEGÖZ KYC/AML](https://img.shields.io/badge/Sandbox-TEPEG%C3%96Z%20KYC%2FAML-f59e0b?style=for-the-badge)](https://deswear.github.io/tepegoz-workbench/)
+[![Zero Dependencies](https://img.shields.io/badge/Architecture-Zero--Dependency-10b981?style=for-the-badge)](#engineering-standards)
+[![Offline-First](https://img.shields.io/badge/Runtime-Offline--First-6366f1?style=for-the-badge)](#engineering-standards)
+[![Strict SHA-256 CSP](https://img.shields.io/badge/Hardening-Strict%20SHA--256%20CSP-ef4444?style=for-the-badge)](#engineering-standards)
 
 </div>
 
 ---
 
-## 🎮 Tarayıcıda Oynanabilir Oyunlar & 3B Simülasyonlar / Playable Web Games & 3D Labs
+## Verification & Grounded AI
 
-| Proje / Project | Açıklama / Highlights | Canlı Bağlantı / Live |
+| Project | What It Does | Link |
 |---|---|---|
-| 🍒 **[Yaşam Maratonu 2D v14](https://github.com/deswear/yasam-maratonu-2d)** | Sıfır bağımlılıklı **60 FPS HTML5 Canvas** açık dünya yaşam RPG'si: **Zorlu Maraton Modu**, **Ustalık Refleks Barı**, **3 Günlük Kira & Canlı Borsa**, **Acil Kurye**, **Kayıp Usta Defteri** & **Kader Kavşağı** (TR/EN, PC + Mobil). | **[▶ Oyna / Play](https://deswear.github.io/yasam-maratonu-2d/)** |
-| 🥊 **[Street Grudge v3.3](https://github.com/deswear/street-grudge)** | İki ekranlı 3 katlı şehirde rakip avı + 2D Street Fighter arenası: **6 Aşamalı Arcade Turnuva Modu**, **5 Dövüşçü (SELİN dahil)**, **Yangın Musluğu Air-Juggle Gayzeri**, **Boss Amir Tarık**, Parry & Ultra Super (TR/EN). | **[▶ Oyna / Play](https://deswear.github.io/street-grudge/)** |
-| 🤖 **[Sihirli Makine (TR / EN)](https://github.com/deswear/sihirli-makine)** | Çift dilli (**TR/EN**) tersine mühendislik ve sayı örüntüsü bulmacası: **20 seviye (Kuantum Ustası dahil)**, Günün Makinesi, Özel Kural Üretici, kombo rozetleri, çevrimdışı PWA & SHA-256 CSP. | **[▶ Oyna / Play](https://deswear.github.io/sihirli-makine/)** |
-| ⚛️ **[GOLIATH v4.1](https://github.com/deswear/goliath-v4)** | Standart Model çok ajanlı parçacık kaos laboratuvarı, **13.6 TeV Antimadde Tekillik Çarpıştırıcısı** ve 3B Einstein-Rosen Kuantum Plazma simülasyonu. | **[▶ 2B Lab](https://deswear.github.io/goliath-v4/)** · **[3B Wormhole](https://deswear.github.io/goliath-v4/goliath-wormhole-3d.html)** |
-| 🌌 **[3B Galaksi Organizasyon Şeması v3.3](https://github.com/deswear/3Borganizasyonsemas-)** | Three.js yörünge tabanlı 3B yönetişim gök haritası: canlı arama (`/`), halka filtreleri, `Fly-To` kamera geçişi ve **What-If Boş Koltuk & Savunma Hattı Simülasyonu** (TR/EN, SHA-256 CSP & SRI). | **[▶ 3B Harita](https://deswear.github.io/3Borganizasyonsemas-/)** |
-| 🏔️ **[Yaşam Maratonu 4D](https://github.com/deswear/yasam-maratonu-4d)** | **Godot 4.3** ile geliştirilip WebAssembly/WebGL2 olarak tarayıcıya aktarılmış 3B/izometrik yaşam ve zaman maratonu RPG (TR/EN). | **[▶ Oyna / Play](https://deswear.github.io/yasam-maratonu-4d/oyna.html)** |
+| **[agent-pr-gate](https://github.com/deswear/agent-pr-gate)** | Deterministic, zero-dependency verification gates for AI-authored pull requests. | Source |
+| **[EvidenceRAG](https://github.com/deswear/EvidenceRAG)** | Evidence-grounded LLM research assistant with hybrid retrieval, strict citations, claim verification, and runtime diagnostics. | Python / RAG |
+| **[NewsMatrix](https://newsmatrix.news)** | Multilingual AI news analysis platform comparing how press across countries frame the same story — extracting shared facts and contradictions. | **[Live App](https://newsmatrix.news)** |
 
 ---
 
-## 🛡️ Güvenlik, Uyum & Yapay Zekâ Sistemleri / Security, Compliance & AI
+## Security & Compliance
 
-| Proje / Project | Ne Yapar / What It Is | Canlı / Demo |
+| Project | What It Does | Live / Demo |
 |---|---|---|
-| 🏢 **[TEPEGÖZ Workbench v7](https://github.com/deswear/tepegoz-workbench)** | Yerel öncelikli, sıfır bağımlılıklı kurumsal **KYC / AIDD / ESR (5549 S.K. / MASAK / Ekim 2026 FATF)** uyum tezgâhı + sıfır veri çıkışlı dolaylı UBO ağacı, Kiril homoglyph yaptırım, Wolfsberg NNS ve FATCA/CRS canlı sandbox'ı (TR/EN). | **[▶ Canlı KYC/AML Sandbox](https://deswear.github.io/tepegoz-workbench/)** |
-| 🧾 **[FATCA / CRS Kontrol v2](https://github.com/deswear/fatca-crs-kontrol)** | Tek HTML dosyasında tamamen çevrimdışı çalışan, CSP SHA-256 doğrulamalı FATCA & OECD CRS (142 ülke TIN, R10, EIN, toplu CSV) öz beyan makullük ön kontrol aracı. | **[▶ Canlı Araç](https://deswear.github.io/fatca-crs-kontrol/)** |
-| 🛡️ **[TEPEGÖZ Çekirdek](https://github.com/deswear/Tepegoz)** | Sıfır dış bağımlılıklı, güvenliği sertleştirilmiş Node.js kişisel asistan çekirdeği: şifreli sırlar, prompt-injection taint takibi ve hash-zincirli denetim kaydı. | **[▶ Canlı Vitrin](https://tepegoz-demo.onrender.com)** |
-| 📰 **[NewsMatrix (SharperEye)](https://newsmatrix.news)** | Farklı ülkelerin basınının aynı haberi nasıl gördüğünü yan yana karşılaştıran, ortak olguları ve çelişkileri çıkaran çok dilli AI haber analizi platformu. | **[newsmatrix.news](https://newsmatrix.news)** |
-| 🔍 **[Threat Hunter](https://github.com/deswear/threat-hunter)** | Windows PC (Autoruns, WMI, ScriptHunt, Sigma/YARA, EventHunt, `PenTest.ps1` yerel saldırı yüzeyi öz-denetimi) ve ADB Android güvenlik tarayıcı paketi. | PowerShell / DFIR |
-| 🔬 **[EvidenceRAG](https://github.com/deswear/EvidenceRAG)** | Kaynak atıflı, iddia doğrulamalı (claim verification) ve çalışma zamanı teşhis sözleşmeli kanıt-temelli RAG araştırma asistanı. | Python / RAG |
+| **[TEPEGÖZ Workbench v7](https://github.com/deswear/tepegoz-workbench)** | Local-first, zero-dependency corporate KYC / AIDD / ESR (Law 5549 / MASAK / FATF) & OSINT compliance workbench with an offline, zero-egress UBO graph, Cyrillic homoglyph sanctions screening, Wolfsberg NNS, and FATCA/CRS sandbox *(EN/TR)*. | **[Live Sandbox](https://deswear.github.io/tepegoz-workbench/)** |
+| **[FATCA / CRS Pre-Check v2](https://github.com/deswear/fatca-crs-kontrol)** | Single-file offline HTML pre-check tool for FATCA and OECD CRS self-certifications (142-country TIN rules, R10, EIN, bulk CSV) hardened with SHA-256 CSP. | **[Open Tool](https://deswear.github.io/fatca-crs-kontrol/)** |
+| **[Threat Hunter](https://github.com/deswear/threat-hunter)** | PowerShell threat-hunting and persistence scanner suite for Windows PCs (Autoruns, WMI, ScriptHunt, Sigma/YARA, EventHunt, local attack-surface audit) and Android via ADB. | PowerShell / DFIR |
+| **TEPEGÖZ Core** *(Private Source)* | Hardened zero-dependency Node.js personal assistant core with encrypted secrets, prompt-injection taint tracking, and hash-chained audit logs. See **[TEPEGÖZ Workbench](https://github.com/deswear/tepegoz-workbench)** for public code. | **[Live Demo](https://tepegoz-demo.onrender.com)** *(may cold-start)* |
+
+- **Security Patch:** **[trafficmonitor-pawnio-fix](https://github.com/deswear/trafficmonitor-pawnio-fix)** — Replaces the vulnerable `WinRing0` kernel driver (`CVE-2020-14979`) in TrafficMonitor with `PawnIO` via `LibreHardwareMonitorLib 0.9.6`.
 
 ---
 
-## 📜 Arşiv Araştırması & Saha Simülatörleri / Research Ateliers & Field Tools
+## Archival Research & Field Tools
 
-- 🏛️ **[Şecere & Osmanlı Arşivi Doğrulama Atölyesi v2 (`devlet-arsivleri-soykutugu`)](https://github.com/deswear/devlet-arsivleri-soykutugu)** — 1500'lere kadar 1:1 belge kanıtlı soy ağacı metodolojisi, Python CLI ve tarayıcıda çevrimdışı çalışan **`<canvas>` 1:1 Paleografya Varak/Filigran Büyüteci, Hicrî/Rûmî Takvim, `Mi` Ofset, Canlı SVG Soy Ağacı & Baskılık Aile/Köy Kitapçığı** → **[▶ Atölye v2](https://deswear.github.io/devlet-arsivleri-soykutugu/)**
-- 🚕 **[TaksiTelsiz (`taksi-telsiz`)](https://github.com/deswear/taksi-telsiz)** — Bas-konuş üstü akıllı taksi telsizi, 6 taksili canlı SVG durak radarı, 10 sn otomatik çağrı devri, Türkçe konum ayrıştırıcı ve Sessiz SOS (Node.js SSE + Sunucusuz Web Simülatörü, TR/EN) → **[▶ Canlı Durak Simülatörü](https://deswear.github.io/taksi-telsiz/)**
+- **[Ottoman & Turkish State Archives Atelier v2 (`devlet-arsivleri-soykutugu`)](https://github.com/deswear/devlet-arsivleri-soykutugu)** — 1:1 primary-source genealogy methodology (1500–1928), Python CLI, and offline strict-CSP browser atelier featuring a `<canvas>` paleography/watermark magnifier, Hijri/Rumi calendar converter, live SVG family tree, and printable booklet → **[Open Atelier](https://deswear.github.io/devlet-arsivleri-soykutugu/)**
+- **[TaksiTelsiz (`taksi-telsiz`)](https://github.com/deswear/taksi-telsiz)** — Zero-dependency smart taxi dispatch & PTT radio with FIFO stand queue, 10-second auto-handover, Turkish address parser, Silent SOS, and serverless browser simulator *(EN/TR)* → **[Live Simulator](https://deswear.github.io/taksi-telsiz/)**
 
 ---
 
-## 🧰 Teknoloji Yığını / Tech Stack
+<details>
+<summary><strong>Playable Browser Games & 3D Simulations (5 zero-dependency / WASM projects — click to expand)</strong></summary>
+
+<br>
+
+| Project | Highlights | Play |
+|---|---|---|
+| **[Yaşam Maratonu 2D v14](https://github.com/deswear/yasam-maratonu-2d)** | Zero-dependency 60 FPS HTML5 Canvas open-world life RPG: Hardcore Marathon mode, Mastery reflex bar, live market, rush courier, and moral crossroads *(EN/TR, desktop + mobile)*. | **[Play](https://deswear.github.io/yasam-maratonu-2d/)** |
+| **[Street Grudge v3.3](https://github.com/deswear/street-grudge)** | Split-screen open-world brawler + 2D fighting arena: 6-stage arcade ladder, 5 fighters, hydrant air-juggle geysers, boss fight, parry & super system *(EN/TR)*. | **[Play](https://deswear.github.io/street-grudge/)** |
+| **[Magic Machine (`sihirli-makine`)](https://github.com/deswear/sihirli-makine)** | Bilingual *(EN/TR)* reverse-engineering and number-pattern puzzle game: 20 levels, Daily Machine, custom rule builder, offline PWA & strict SHA-256 CSP. | **[Play](https://deswear.github.io/sihirli-makine/)** |
+| **[Yaşam Maratonu 4D](https://github.com/deswear/yasam-maratonu-4d)** | Godot 4.3 3D isometric life & time RPG exported to WebAssembly/WebGL2 for instant browser play *(EN/TR)*. | **[Play](https://deswear.github.io/yasam-maratonu-4d/oyna.html)** |
+| **[GOLIATH v4.1](https://github.com/deswear/goliath-v4)** | Multi-agent Standard Model particle chaos lab, 13.6 TeV antimatter singularity collider, and 3D Einstein-Rosen wormhole simulation. | **[2D Lab](https://deswear.github.io/goliath-v4/)** · **[3D Wormhole](https://deswear.github.io/goliath-v4/goliath-wormhole-3d.html)** |
+
+</details>
+
+---
+
+## Engineering Standards
+
+- **Zero-Dependency & Offline-First:** Core tools and games run directly in the browser or standard runtime with no rotting dependency trees and zero silent network egress.
+- **Hardened by Default:** Strict `SHA-256` Content Security Policy (CSP), Subresource Integrity (SRI), constant-time checks, and local-only data processing for sensitive compliance/archival workflows.
+- **Deterministic Verification:** Claims, PRs, compliance rules, and archival lineages are verified against reproducible rules and primary sources.
+
+---
+
+## Tech Stack
 
 <p>
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
   <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white">
-  <img alt="Three.js" src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white">
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
   <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
   <img alt="HTML5 Canvas" src="https://img.shields.io/badge/HTML5%20Canvas-E34F26?style=flat-square&logo=html5&logoColor=white">
   <img alt="Godot 4.3" src="https://img.shields.io/badge/Godot%204.3-478CBF?style=flat-square&logo=godotengine&logoColor=white">
   <img alt="WebAssembly" src="https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white">
+  <img alt="Three.js" src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white">
   <img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white">
   <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
 </p>
