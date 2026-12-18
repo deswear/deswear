@@ -6,7 +6,7 @@
 *Named after a ~450-million-year-old living fossil: small shell, minimal moving parts, still running.*
 
 [![Live: NewsMatrix](https://img.shields.io/badge/Live-NewsMatrix.news-0ea5e9?style=for-the-badge)](https://newsmatrix.news)
-[![Sandbox: TEPEGÖZ KYC/AML](https://img.shields.io/badge/Sandbox-TEPEG%C3%96Z%20KYC%2FAML-f59e0b?style=for-the-badge)](https://deswear.github.io/tepegoz-workbench/)
+[![Sandbox: TEPEGÖZ KYC/AML](https://img.shields.io/badge/Sandbox-TEPEG%C3%96Z%20KYC%2FAML-f59e0b?style=for-the-badge)](https://deswear.github.io/tepegoz-workbench/?lang=en)
 [![Play: Life Marathon 2D](https://img.shields.io/badge/Play-Life%20Marathon%202D-22c55e?style=for-the-badge)](https://deswear.github.io/yasam-maratonu-2d/)
 [![Zero Dependencies](https://img.shields.io/badge/Architecture-Zero--Dependency-10b981?style=for-the-badge)](#engineering-standards)
 [![Strict SHA-256 CSP](https://img.shields.io/badge/Hardening-Strict%20SHA--256%20CSP-ef4444?style=for-the-badge)](#engineering-standards)
@@ -29,8 +29,8 @@
 
 | Project | What It Does | Live / Demo |
 |---|---|---|
-| **[TEPEGÖZ Workbench v7](https://github.com/deswear/tepegoz-workbench)** | Local-first, zero-dependency corporate KYC / AIDD / ESR (Law 5549 / MASAK / FATF) & OSINT compliance workbench with an offline, zero-egress UBO graph, Cyrillic homoglyph sanctions screening, Wolfsberg NNS, and FATCA/CRS sandbox *(EN/TR)*. | **[Live Sandbox](https://deswear.github.io/tepegoz-workbench/)** |
-| **[FATCA / CRS Pre-Check v2](https://github.com/deswear/fatca-crs-kontrol)** | Single-file offline HTML pre-check tool for FATCA and OECD CRS self-certifications (142-country TIN rules, R10, EIN, bulk CSV) hardened with SHA-256 CSP. | **[Open Tool](https://deswear.github.io/fatca-crs-kontrol/)** |
+| **[TEPEGÖZ Workbench v7](https://github.com/deswear/tepegoz-workbench)** | Local-first, zero-dependency corporate KYC / AIDD / ESR (Law 5549 / MASAK / FATF) & OSINT compliance workbench with an offline, zero-egress UBO graph, Cyrillic homoglyph sanctions screening, Wolfsberg NNS, and FATCA/CRS sandbox *(EN/TR)*. | **[Live Sandbox](https://deswear.github.io/tepegoz-workbench/?lang=en)** |
+| **[FATCA / CRS Pre-Check v2](https://github.com/deswear/fatca-crs-kontrol)** | Single-file offline HTML pre-check tool for FATCA and OECD CRS self-certifications (142-country TIN rules, R10, EIN, bulk CSV) hardened with SHA-256 CSP. | **[Open Tool](https://deswear.github.io/fatca-crs-kontrol/FATCA-CRS-Kontrol.html?lang=en)** |
 | **[Threat Hunter](https://github.com/deswear/threat-hunter)** | PowerShell threat-hunting and persistence scanner suite for Windows PCs (Autoruns, WMI, ScriptHunt, Sigma/YARA, EventHunt, local attack-surface audit) and Android via ADB. | PowerShell / DFIR |
 | **Citadel Core** *(Private Source)* | Hardened zero-dependency Node.js personal assistant core with encrypted secrets, prompt-injection taint tracking, and hash-chained audit logs. See **[TEPEGÖZ Workbench](https://github.com/deswear/tepegoz-workbench)** for public code. | **[Live Demo](https://tepegoz-demo.onrender.com)** *(may cold-start)* |
 
@@ -53,8 +53,8 @@
 
 ## Archival Research & Field Tools
 
-- **[Ottoman & Turkish State Archives Atelier v2](https://github.com/deswear/devlet-arsivleri-soykutugu)** — 1:1 primary-source genealogy methodology (1500–1928), Python CLI, and offline strict-CSP browser atelier featuring a `<canvas>` paleography/watermark magnifier, Hijri/Rumi calendar converter, live SVG family tree, and printable booklet → **[Open Atelier](https://deswear.github.io/devlet-arsivleri-soykutugu/)**
-- **[Taxi Dispatch & PTT Radio Simulator](https://github.com/deswear/taksi-telsiz)** — Zero-dependency smart taxi dispatch & PTT radio with FIFO stand queue, 10-second auto-handover, Turkish address parser, Silent SOS, and serverless browser simulator *(EN/TR)* → **[Live Simulator](https://deswear.github.io/taksi-telsiz/)**
+- **[Ottoman & Turkish State Archives Atelier v2](https://github.com/deswear/devlet-arsivleri-soykutugu)** — 1:1 primary-source genealogy methodology (1500–1928), Python CLI, and offline strict-CSP browser atelier featuring a `<canvas>` paleography/watermark magnifier, Hijri/Rumi calendar converter, live SVG family tree, and printable booklet → **[Open Atelier](https://deswear.github.io/devlet-arsivleri-soykutugu/?lang=en)**
+- **[Taxi Dispatch & PTT Radio Simulator](https://github.com/deswear/taksi-telsiz)** — Zero-dependency smart taxi dispatch & PTT radio with FIFO stand queue, 10-second auto-handover, Turkish address parser, Silent SOS, and serverless browser simulator *(EN/TR)* → **[Live Simulator](https://deswear.github.io/taksi-telsiz/?lang=en)**
 
 ---
 
