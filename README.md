@@ -50,14 +50,6 @@
 
 ---
 
-## Interactive Simulations
-
-| Project | What It Does | Live |
-|---|---|---|
-| **[GOLIATH v4.1](https://github.com/deswear/goliath-v4)** | Multi-agent Standard Model particle chaos lab, 13.6 TeV antimatter singularity collider, and 3D Einstein-Rosen wormhole simulation. | **[2D Lab](https://deswear.github.io/goliath-v4/)** · **[3D Wormhole](https://deswear.github.io/goliath-v4/goliath-wormhole-3d.html)** |
-
----
-
 ## Archival Research & Field Tools
 
 - **[Ottoman & Turkish State Archives Atelier v2](https://github.com/deswear/devlet-arsivleri-soykutugu)** — 1:1 primary-source genealogy methodology (1500–1928), Python CLI, and offline strict-CSP browser atelier featuring a `<canvas>` paleography/watermark magnifier, Hijri/Rumi calendar converter, live SVG family tree, and printable booklet → **[Open Atelier](https://deswear.github.io/devlet-arsivleri-soykutugu/?lang=en)**
