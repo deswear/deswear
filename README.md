@@ -41,13 +41,20 @@
 | Project | Highlights | Play |
 |---|---|---|
 | **[Volt Arcade Hub](https://github.com/deswear/volt-arcade)** | Unified zero-dependency HTML5 arcade hub: **QUADCOPTER 3D** and **VOLT-CUT** — instant browser play + Android Closed Testing links. | **[Play Hub](https://deswear.github.io/volt-arcade/)** |
-| **[Life Marathon 2D v14](https://github.com/deswear/yasam-maratonu-2d)** | Zero-dependency 60 FPS HTML5 Canvas open-world life RPG: Hardcore Marathon mode, Mastery reflex bar, live market, rush courier, and moral crossroads *(EN/TR, desktop + mobile)*. | **[Play](https://deswear.github.io/yasam-maratonu-2d/)** |
+| **[Life Marathon 2D v14 (HTML5 Canvas)](https://github.com/deswear/yasam-maratonu-2d)** | Zero-dependency 60 FPS HTML5 Canvas open-world life RPG: Hardcore Marathon mode, Mastery reflex bar, live market, rush courier, and moral crossroads *(EN/TR, desktop + mobile)*. | **[Play](https://deswear.github.io/yasam-maratonu-2d/)** |
 | **[Street Grudge v3.3](https://github.com/deswear/street-grudge)** | Split-screen open-world brawler + 2D fighting arena: 6-stage arcade ladder, 5 fighters, hydrant air-juggle geysers, boss fight, parry & super system *(EN/TR)*. | **[Play](https://deswear.github.io/street-grudge/)** |
 | **[Magic Machine](https://github.com/deswear/sihirli-makine)** | Bilingual *(EN/TR)* reverse-engineering and number-pattern puzzle game: 20 levels, Daily Machine, custom rule builder, offline PWA & strict SHA-256 CSP. | **[Play](https://deswear.github.io/sihirli-makine/)** |
-| **[Life Marathon 4D](https://github.com/deswear/yasam-maratonu-4d)** | Godot 4.3 3D isometric life & time RPG exported to WebAssembly/WebGL2 for instant browser play *(EN/TR)*. | **[Play](https://deswear.github.io/yasam-maratonu-4d/oyna.html)** |
-| **[GOLIATH v4.1](https://github.com/deswear/goliath-v4)** | Multi-agent Standard Model particle chaos lab, 13.6 TeV antimatter singularity collider, and 3D Einstein-Rosen wormhole simulation. | **[2D Lab](https://deswear.github.io/goliath-v4/)** · **[3D Wormhole](https://deswear.github.io/goliath-v4/goliath-wormhole-3d.html)** |
+| **[Life Marathon 4D (Godot 4.3 3D Web)](https://github.com/deswear/yasam-maratonu-4d)** | Godot 4.3 3D isometric life & time RPG exported to WebAssembly/WebGL2 for instant browser play *(EN/TR)*. | **[Play](https://deswear.github.io/yasam-maratonu-4d/oyna.html)** |
 
 - **Android Closed Testing:** [QUADCOPTER 3D (Play)](https://play.google.com/apps/testing/com.berkehan.quadtunnel3d) · [VOLT-CUT (Play)](https://play.google.com/apps/testing/com.berkehan.voltcut) · [Tester Google Group](https://groups.google.com/g/voltcut-test)
+
+---
+
+## Interactive Simulations
+
+| Project | What It Does | Live |
+|---|---|---|
+| **[GOLIATH v4.1](https://github.com/deswear/goliath-v4)** | Multi-agent Standard Model particle chaos lab, 13.6 TeV antimatter singularity collider, and 3D Einstein-Rosen wormhole simulation. | **[2D Lab](https://deswear.github.io/goliath-v4/)** · **[3D Wormhole](https://deswear.github.io/goliath-v4/goliath-wormhole-3d.html)** |
 
 ---
 
