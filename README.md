@@ -7,7 +7,7 @@
 
 [![Live: NewsMatrix](https://img.shields.io/badge/Live-NewsMatrix.news-0ea5e9?style=for-the-badge)](https://newsmatrix.news)
 [![Sandbox: TEPEGÖZ KYC/AML](https://img.shields.io/badge/Sandbox-TEPEG%C3%96Z%20KYC%2FAML-f59e0b?style=for-the-badge)](https://deswear.github.io/tepegoz-workbench/?lang=en)
-[![Play: Life Marathon 2D](https://img.shields.io/badge/Play-Life%20Marathon%202D-22c55e?style=for-the-badge)](https://deswear.github.io/yasam-maratonu-2d/)
+[![Play: Volt Arcade](https://img.shields.io/badge/Play-Volt%20Arcade%20Hub-22c55e?style=for-the-badge)](https://deswear.github.io/volt-arcade/)
 [![Zero Dependencies](https://img.shields.io/badge/Architecture-Zero--Dependency-10b981?style=for-the-badge)](#engineering-standards)
 [![Strict SHA-256 CSP](https://img.shields.io/badge/Hardening-Strict%20SHA--256%20CSP-ef4444?style=for-the-badge)](#engineering-standards)
 
@@ -19,40 +19,35 @@
 
 | Project | What It Does | Link |
 |---|---|---|
-| **[agent-pr-gate](https://github.com/deswear/agent-pr-gate)** | Deterministic, zero-dependency verification gates for AI-authored pull requests. | Source |
-| **[EvidenceRAG](https://github.com/deswear/EvidenceRAG)** | Evidence-grounded LLM research assistant with hybrid retrieval, strict citations, claim verification, and runtime diagnostics. | Python / RAG |
-| **[NewsMatrix](https://newsmatrix.news)** | Multilingual AI news analysis platform comparing how press across countries frame the same story — extracting shared facts and contradictions. | **[Live App](https://newsmatrix.news)** |
+| **[agent-pr-gate](https://github.com/deswear/agent-pr-gate)** | Deterministic, zero-dependency verification gates for AI-authored pull requests. | **[Source](https://github.com/deswear/agent-pr-gate)** |
+| **[EvidenceRAG](https://github.com/deswear/EvidenceRAG)** | Evidence-grounded LLM research assistant with hybrid retrieval, strict citations, claim verification, and runtime diagnostics. | **[Source](https://github.com/deswear/EvidenceRAG)** |
+| **[NewsMatrix](https://github.com/deswear/newsmatrix-proof)** | Multilingual AI news analysis platform comparing how press across countries frame the same story — extracting shared facts and contradictions. | **[Live App](https://newsmatrix.news)** |
 
 ---
 
 ## Security & Compliance
 
-| Project | What It Does | Live / Demo |
+| Project | What It Does | Live / Source |
 |---|---|---|
 | **[TEPEGÖZ Workbench v7](https://github.com/deswear/tepegoz-workbench)** | Local-first, zero-dependency corporate KYC / AIDD / ESR (Law 5549 / MASAK / FATF) & OSINT compliance workbench with an offline, zero-egress UBO graph, Cyrillic homoglyph sanctions screening, Wolfsberg NNS, and FATCA/CRS sandbox *(EN/TR)*. | **[Live Sandbox](https://deswear.github.io/tepegoz-workbench/?lang=en)** |
 | **[FATCA / CRS Pre-Check v2](https://github.com/deswear/fatca-crs-kontrol)** | Single-file offline HTML pre-check tool for FATCA and OECD CRS self-certifications (142-country TIN rules, R10, EIN, bulk CSV) hardened with SHA-256 CSP. | **[Open Tool](https://deswear.github.io/fatca-crs-kontrol/FATCA-CRS-Kontrol.html?lang=en)** |
-| **[Threat Hunter](https://github.com/deswear/threat-hunter)** | PowerShell threat-hunting and persistence scanner suite for Windows PCs (Autoruns, WMI, ScriptHunt, Sigma/YARA, EventHunt, local attack-surface audit) and Android via ADB. | PowerShell / DFIR |
-| **Citadel Core** *(Private Source)* | Hardened zero-dependency Node.js personal assistant core with encrypted secrets, prompt-injection taint tracking, and hash-chained audit logs. See **[TEPEGÖZ Workbench](https://github.com/deswear/tepegoz-workbench)** for public code. | **[Live Demo](https://tepegoz-demo.onrender.com)** *(may cold-start)* |
-
-- **Security Patch:** **[trafficmonitor-pawnio-fix](https://github.com/deswear/trafficmonitor-pawnio-fix)** — Replaces the vulnerable `WinRing0` kernel driver (`CVE-2020-14979`) in TrafficMonitor with `PawnIO` via `LibreHardwareMonitorLib 0.9.6`.
+| **[Threat Hunter](https://github.com/deswear/threat-hunter)** | PowerShell threat-hunting and persistence scanner suite for Windows PCs (Autoruns, WMI, ScriptHunt, Sigma/YARA, EventHunt, local attack-surface audit) and Android via ADB. | **[Source](https://github.com/deswear/threat-hunter)** |
+| **[trafficmonitor-pawnio-fix](https://github.com/deswear/trafficmonitor-pawnio-fix)** | Replaces the vulnerable `WinRing0` kernel driver (`CVE-2020-14979`) in TrafficMonitor with `PawnIO` via `LibreHardwareMonitorLib 0.9.6`. | **[Patch](https://github.com/deswear/trafficmonitor-pawnio-fix)** |
 
 ---
 
-## Playable Browser Games & 3D Simulations
+## Playable Browser & Mobile Games
 
 | Project | Highlights | Play |
 |---|---|---|
+| **[Volt Arcade Hub](https://github.com/deswear/volt-arcade)** | Unified zero-dependency HTML5 arcade hub: **QUADCOPTER 3D**, **VOLT-CUT**, **Volt Arcade 3-in-1**, and **VoltRex Play** — instant browser play + Android Closed Testing links. | **[Play Hub](https://deswear.github.io/volt-arcade/)** |
 | **[Life Marathon 2D v14](https://github.com/deswear/yasam-maratonu-2d)** | Zero-dependency 60 FPS HTML5 Canvas open-world life RPG: Hardcore Marathon mode, Mastery reflex bar, live market, rush courier, and moral crossroads *(EN/TR, desktop + mobile)*. | **[Play](https://deswear.github.io/yasam-maratonu-2d/)** |
 | **[Street Grudge v3.3](https://github.com/deswear/street-grudge)** | Split-screen open-world brawler + 2D fighting arena: 6-stage arcade ladder, 5 fighters, hydrant air-juggle geysers, boss fight, parry & super system *(EN/TR)*. | **[Play](https://deswear.github.io/street-grudge/)** |
 | **[Magic Machine](https://github.com/deswear/sihirli-makine)** | Bilingual *(EN/TR)* reverse-engineering and number-pattern puzzle game: 20 levels, Daily Machine, custom rule builder, offline PWA & strict SHA-256 CSP. | **[Play](https://deswear.github.io/sihirli-makine/)** |
 | **[Life Marathon 4D](https://github.com/deswear/yasam-maratonu-4d)** | Godot 4.3 3D isometric life & time RPG exported to WebAssembly/WebGL2 for instant browser play *(EN/TR)*. | **[Play](https://deswear.github.io/yasam-maratonu-4d/oyna.html)** |
 | **[GOLIATH v4.1](https://github.com/deswear/goliath-v4)** | Multi-agent Standard Model particle chaos lab, 13.6 TeV antimatter singularity collider, and 3D Einstein-Rosen wormhole simulation. | **[2D Lab](https://deswear.github.io/goliath-v4/)** · **[3D Wormhole](https://deswear.github.io/goliath-v4/goliath-wormhole-3d.html)** |
-| **[3D Orbital Governance Map](https://github.com/deswear/orbital-governance-3d)** | Three.js interactive orbital governance & org-chart visualizer with live search (`/`), ring filters, fly-to camera, and What-If seat simulator *(EN/TR, strict CSP & SRI)*. | **[Open 3D Map](https://deswear.github.io/orbital-governance-3d/)** |
 
-### Mobile Arcade Games (Android Closed Testing)
-
-- **QUADCOPTER 3D: Neon Tunnel** — 1.6 MB zero-dependency offline neon tunnel arcade (Capacitor 6 + HTML5 Canvas) → **[Join Google Group](https://groups.google.com/g/voltcut-test)** · **[Closed Testing (Play)](https://play.google.com/apps/testing/com.berkehan.quadtunnel3d)**
-- **VOLT-CUT: Neon Area Slicer** — Offline neon territory-slicing arcade → **[Closed Testing (Play)](https://play.google.com/apps/testing/com.berkehan.voltcut)**
+- **Android Closed Testing:** [QUADCOPTER 3D (Play)](https://play.google.com/apps/testing/com.berkehan.quadtunnel3d) · [VOLT-CUT (Play)](https://play.google.com/apps/testing/com.berkehan.voltcut) · [Tester Google Group](https://groups.google.com/g/voltcut-test)
 
 ---
 
