@@ -49,6 +49,11 @@
 | **[GOLIATH v4.1](https://github.com/deswear/goliath-v4)** | Multi-agent Standard Model particle chaos lab, 13.6 TeV antimatter singularity collider, and 3D Einstein-Rosen wormhole simulation. | **[2D Lab](https://deswear.github.io/goliath-v4/)** · **[3D Wormhole](https://deswear.github.io/goliath-v4/goliath-wormhole-3d.html)** |
 | **[3D Orbital Governance Map](https://github.com/deswear/orbital-governance-3d)** | Three.js interactive orbital governance & org-chart visualizer with live search (`/`), ring filters, fly-to camera, and What-If seat simulator *(EN/TR, strict CSP & SRI)*. | **[Open 3D Map](https://deswear.github.io/orbital-governance-3d/)** |
 
+### Mobile Arcade Games (Android Closed Testing)
+
+- **QUADCOPTER 3D: Neon Tunnel** — 1.6 MB zero-dependency offline neon tunnel arcade (Capacitor 6 + HTML5 Canvas) → **[Join Google Group](https://groups.google.com/g/voltcut-test)** · **[Closed Testing (Play)](https://play.google.com/apps/testing/com.berkehan.quadtunnel3d)**
+- **VOLT-CUT: Neon Area Slicer** — Offline neon territory-slicing arcade → **[Closed Testing (Play)](https://play.google.com/apps/testing/com.berkehan.voltcut)**
+
 ---
 
 ## Archival Research & Field Tools
